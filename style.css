@@ -1,0 +1,33 @@
+body {
+    background-image: url("pp.jpg");
+
+    background-size: contain;
+    ;
+   visibility:visible;
+
+p{color: rgb(0, 0, 0)
+    
+
+}
+  
+
+}
+h1{
+
+    text-align: center;
+    text-decoration: dotted underline;
+    
+}
+h3{ text-align: center;
+background-clip: padding-box;
+};
+#button { background-color: red;
+}
+
+p{text-wrap: wrap; text-align: center;};
+h2{
+    color: antiquewhite
+};
+
+
+

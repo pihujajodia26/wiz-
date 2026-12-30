@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Page</title>
+</head>
+<link rel="stylesheet" href="st.css">
+
+<body>
+<h1>Registration</h1>   
+<p>Please fill out the form below to register for the event.</p>
+<form action="submit_registration.php" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="class">Class:</label><br>
+    <input type="text" id="class" name="class" required><br><br>
+
+    <label for="mobile_number">Mobile Number:</label><br>
+    <input type="text" id="mobile_number" name="mobile_number" required><br><br>
+
+    <label for="institution_name">Institution Name:</label><br>
+    <input type="text" id="institution_name" name="institution_name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="1" required><br><br>
+    
+    <h4> List of Events </h4>
+    <input type="checkbox" id="calculator" name="calculator" value="calculator">
+    <label for="calculator">Calculator</label><br>
+    <input type="checkbox" id="abacus" name="abacus" value="abacus">
+    <label for="abacus">Abacus Workshop</label><br>
+    <input type="checkbox" id="quiz" name="quiz" value="quiz">
+    <label for="quiz">Maths Quiz</label><br>
+    <input type="checkbox" id="integration" name="integration" value="integration">
+    <label for="integration">Integration Bee</label><br>
+    <input type="checkbox" id="lecture" name="lecture" value="lecture">
+    <label for="lecture">Guest Lecture</label><br>
+    <input type="submit" value="Register">
+
+</body>
+</html>

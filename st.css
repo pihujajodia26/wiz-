@@ -1,0 +1,18 @@
+
+
+body { 
+    background-image: url(pp.jpg);
+    background-size: cover;
+
+}
+th{ 
+text-decoration: solid underline;
+text: size adjust 20px;
+
+}
+tr { 
+    text-align: left;
+}
+.p { 
+    text-align: right;
+}
